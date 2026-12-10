@@ -1,0 +1,9 @@
+# Local software/cache files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
+# Native SolidWorks working/backup files may be added intentionally later
+*.bak

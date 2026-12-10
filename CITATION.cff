@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use or refer to this project, cite the repository and the research paper when a stable release is available."
+title: "Shark Dermal Denticle-Inspired Aerodynamics"
+authors:
+  - family-names: Renugopal
+    given-names: Jeevesh
+version: 0.1.0
+date-released: 2026-12-10
+type: software
